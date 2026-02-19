@@ -1,0 +1,52 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.header
+{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 10px;
+
+}
+.header div a{
+    text-decoration: none;
+    color: white;
+    padding-right: 20px;
+}
+.manvith{
+    background-image: url("https://i.pinimg.com/1200x/8b/8d/68/8b8d68a2fbfd23930de9dbc9da6fb0c2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 70vh;
+    background-position: top;
+
+}
+.ropy
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+button
+{
+    padding: 10px;
+    color: white;
+    background-color: blue;
+
+}
+
+
+
+
+
+
+
+
+
+
